@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Sunnyside agency landing page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="navbar">
+
+      <div class="mini1">
+        <img src="images\logo.svg" alt="sunnyside logo">
+      </div>
+       
+      <img src="images\icon-hamburger.svg" alt="icon menu" id="iicon">
+
+      <div class="mini2">
+        <ul>
+          <li><a>About</a></li>
+          <li><a>Services</a></li>
+          <li><a>Projects</a></li>
+          <li><a id="contact">CONTACT</a></li>
+        </ul>
+      </div>
+
+      <h1>WE ARE CREATIVES</h1>
+
+    </div>
+
+    <div class="grid">
+
+      <div class="one">
+        <h2>Transform your brand</h2>
+        <p> We are a full-service creative agency specializing in helping brands grow fast.
+          Engage your clients through compelling visuals that do most of the marketing for you.</p>
+        <button><a>LEARN MORE</a></button>
+      </div>
+
+      <div class="two">
+        <img src="images\desktop\image-transform.jpg" alt="egg">
+      </div>
+
+      <div class="three">
+        <img src="images\desktop\image-stand-out.jpg" alt="pink cup">
+      </div>
+
+      <div class="four">
+        <h2>Stand out to the right audience</h2>
+        <p>Using a collaborative formula of designers, researchers, photographers, videographers, and copywriters, we’ll
+          build
+          and extend your brand in digital places.</p>
+        <button><a>LEARN MORE</a></button>
+      </div>
+
+      <div class="five">
+        <h3>Graphic Design</h3>
+        <p>Great design makes you memorable. We deliver artwork that underscores your brand message and captures
+          potential
+          clients’ attention.</p>
+      </div>
+
+      <div class="six">
+        <h3>Photography</h3>
+        <p>Increase your credibility by getting the most stunning, high-quality photos that improve your business image.</p>
+      </div>
+
+      <div class="seven">CLIENT TESTIMONIALS</div>
+
+      <div class="eight">
+        <img src="images\image-emily.jpg" alt="emily image">
+        <p>We put our trust in Sunnyside and they delivered, making sure our needs were met and deadlines were always hit.</p>
+        <p id="name"><strong>Emily R.</strong></p>
+        <p id="job">Marketing Director</p>
+      </div>
+
+      <div class="nine">
+        <img src="images\image-thomas.jpg" alt="Thomas image">
+        <p>Sunnyside’s enthusiasm coupled with their keen interest in our brand’s success made it a satisfying and enjoyable experience.</p>
+        <p id="name"><strong>Thomas S.</strong></p>
+        <p id="job">Chief Operating Officer</p>
+      </div>
+
+      <div class="ten">
+        <img src="images\image-jennie.jpg" alt="Jennie image">
+        <p>Incredible end result! Our sales increased over 400% when we worked with Sunnyside. Highly recommended!</p>
+        <p id="name"><strong>Jennie F.</strong></p>
+        <p id="job">Business Owner</p>
+      </div>
+
+      <div class="eleven">
+        <div class="eleven1">
+          <img src="images\desktop\image-gallery-milkbottles.jpg" alt="milk bottles">
+        </div>
+        <div class="eleven2">
+          <img src="images\desktop\image-gallery-orange.jpg" alt="orange in a dish">
+        </div>
+      </div>
+
+      <div class="twelve">
+        <div class="twelve1">
+          <img src="images\desktop\image-gallery-cone.jpg" alt="cone">
+        </div>
+        <div class="twelve2">
+          <img src="images\desktop\image-gallery-sugarcubes.jpg" alt="sugar cubes">
+        </div>
+      </div>
+
+      <div class="thirteen">
+        <img src="images/logo.svg" alt="sunnyside logo"  id="logo">
+        <div class="fo">
+          <p>About</p>
+          <p>Services</p>
+          <p>Projects</p>
+        </div>
+
+        <div class="socials">
+          <img src="images\icon-facebook.svg" alt="facebook icon">
+          <img src="images\icon-instagram.svg" alt="instgram icon">
+          <img src="images\icon-twitter.svg" alt="twitter icon">
+          <img src="images\icon-pinterest.svg" alt="pinterest icon">
+        </div>
+      </div>
+
+    </div>
+  <div class="attribution">
+      Coded by <strong>Djihed Belabbes</strong> —
+      <a href="https://github.com/tchonsa" target="_blank">GitHub</a> |
+      <a href="https://www.linkedin.com/in/belabbes-djihad-180b11225?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+        target="_blank">LinkedIn</a>.
+    </div>
+
+  </div>
+
+
+  <script>
+  const menuBtn = document.getElementById("iicon");
+  const menu = document.querySelector(".mini2 ul");
+
+  menuBtn.addEventListener("click", () => {
+    menu.classList.toggle("open");
+  });
+</script>
+
+
+
+</body>
+
+</html>
